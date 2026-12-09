@@ -1,0 +1,13 @@
+# Secrets
+.env
+
+# Personal scratch folder - anything in here is never committed
+dont-commit/
+
+# Python
+__pycache__/
+.venv/
+
+# Windows/Office junk
+*:Zone.Identifier
+~$*

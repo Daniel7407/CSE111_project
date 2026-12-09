@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brawl Stars Analytics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Gabarito:wght@400;600;700&family=Martian+Mono:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">
+    <div class="logo">BS</div>
+    <div><h1>Brawl Stars Analytics</h1></div>
+  </a>
+  <nav class="tabs">
+    <a href="#/" data-tab="dash">Dashboard</a>
+    <a href="#/brawlers" data-tab="brawlers">Brawlers</a>
+    <a href="#/maps" data-tab="maps">Maps</a>
+    <a href="#/players" data-tab="players">Players &amp; Clubs</a>
+    <a href="#/import" data-tab="import">Live Import</a>
+    <a href="#/sql" data-tab="sql">SQL Statements</a>
+  </nav>
+</header>
+<div id="view"><div class="loading">Loading</div></div>
+
+<div id="tip" role="tooltip"></div>
+<dialog id="sqlModal">
+  <header><h3 id="sqlTitle">SQL</h3><button class="ghost" id="sqlClose">Close</button></header>
+  <p class="hint">Supplementary read-only query used by this page (not one of the 31 Checkpoint 2 statements).</p>
+  <pre class="sql" id="sqlBody"></pre>
+</dialog>
+<script src="/app.js"></script>
+</body>
+</html>
